@@ -73,6 +73,7 @@ Please prioritize your own work shifts, help-desks, RBK assignments, and family 
 [Building Serverless Mobile Applications with React Native & AWS](https://medium.com/react-native-training/building-serverless-mobile-applications-with-react-native-aws-740ecf719fce)  
 
 #### React Native Tools:  
+[Styling Cheat Sheet](https://github.com/vhpoet/react-native-styling-cheat-sheet)
 [Online React Native Code Editor](https://snack.expo.io/)  
 [Ignite 2 — The shortcut for new React Native projects](https://medium.com/react-native-training/ignite-2-the-shortcut-for-new-react-native-projects-b62376da6c5d)  
 
